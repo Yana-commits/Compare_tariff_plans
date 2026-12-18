@@ -31,7 +31,7 @@ This project analyzes customer behavior and compares two mobile tariff plans to 
 Explore the interactive Tableau Public dashboard:
 
 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/yana.kovrigina/viz/Tariffplans/Dashboard2)
-[View Compare tariff plan resentation](https://public.tableau.com/app/profile/yana.kovrigina/viz/Tariffplans/Dashboard2)
+[View Compare tariff plan resentation](https://gamma.app/docs/Ultra-earns-more-per-customer-Smart-still-matters-at-scale-b5a7bvd1vcylo9s)
 
 ## Results
 Conducted a comparative analysis of two mobile tariff plans, identified differences in customer behavior, and evaluated their revenue performance using statistical methods.
